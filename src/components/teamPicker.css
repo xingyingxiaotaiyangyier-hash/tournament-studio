@@ -1,0 +1,24 @@
+﻿.team-select-picker { display: grid; gap: 14px; margin: 12px 0 16px; }
+.team-select-toolbar { display: flex; align-items: end; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.team-search { min-width: 240px; flex: 1; }
+.team-select-count { color: var(--theme-text-muted, #8ea4ba); font-size: 12px; white-space: nowrap; }
+.team-select-count strong { color: var(--theme-text, #e2eaf3); font-size: 16px; }
+.team-select-count span { color: var(--theme-text-faint, #6f8499); }
+.team-group { border: 1px solid var(--theme-border, #26384b); border-radius: 12px; padding: 12px; background: rgba(255,255,255,.018); }
+.team-group > header { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.team-group h3 { margin: 0; font-size: 14px; color: var(--theme-text, #e2eaf3); }
+.team-group > header span { font-size: 11px; color: var(--theme-text-muted, #8ea4ba); }
+.team-card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.team-card { position: relative; display: grid; grid-template-columns: 28px minmax(0, 1fr); align-items: center; gap: 8px; min-height: 58px; padding: 9px 10px; border: 1px solid var(--theme-border, #26384b); border-radius: 10px; background: var(--theme-panel, #152131); color: var(--theme-text, #e2eaf3); text-align: left; cursor: pointer; }
+.team-card:hover:not(:disabled) { border-color: var(--theme-accent, #4b8bd8); }
+.team-card.is-selected { border-color: var(--theme-accent, #4b8bd8); box-shadow: inset 0 0 0 1px var(--theme-accent, #4b8bd8); background: rgba(75,139,216,.12); }
+.team-card:disabled { opacity: .45; cursor: not-allowed; }
+.team-card-avatar { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; background: rgba(75,139,216,.18); color: var(--theme-accent, #8fc1ff); font-weight: 700; }
+.team-card-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; font-weight: 600; }
+.team-card-seed, .team-card-region { grid-column: 2; font-size: 10px; color: var(--theme-text-muted, #8ea4ba); }
+.team-card-seed { color: var(--theme-accent, #8fc1ff); }
+@media (max-width: 640px) {
+  .team-card-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+  .team-select-toolbar { align-items: stretch; }
+  .team-search { min-width: 0; }
+}

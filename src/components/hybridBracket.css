@@ -1,0 +1,4 @@
+.hybrid-phase-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.hybrid-phase-tabs button { padding: 10px 14px; border: 1px solid var(--wb-border); border-radius: 8px; background: var(--wb-panel); color: var(--wb-text); cursor: pointer; }
+.hybrid-phase-tabs button[aria-selected="true"] { border-color: var(--wb-accent, #3b82f6); background: rgba(59,130,246,.12); }
+.hybrid-bracket { min-width: 0; }

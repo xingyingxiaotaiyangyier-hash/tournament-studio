@@ -1,0 +1,12 @@
+collapse
+invisible
+static
+isolate
+container
+inline
+inline-block
+ordinal
+outline
+grayscale
+filter!
+transition

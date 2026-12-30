@@ -1,0 +1,1 @@
+export { withBrowserWrite } from './storageGate';

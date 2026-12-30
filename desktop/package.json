@@ -1,0 +1,50 @@
+{
+  "name": "tournament-studio-desktop",
+  "productName": "Tournament Studio",
+  "version": "1.5.9",
+  "description": "Tournament Studio Windows desktop",
+  "author": "Tournament Studio",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {
+    "dist": "npm --prefix .. run build && electron-builder --win nsis portable --x64"
+  },
+  "build": {
+    "appId": "studio.tournament.desktop",
+    "directories": {
+      "output": "../release/windows",
+      "buildResources": "resources"
+    },
+    "files": [
+      "main.cjs",
+      "preload.cjs",
+      "vault.cjs",
+      "resources/icon.ico",
+      {
+        "from": "../dist",
+        "to": "renderer",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "win": {
+      "icon": "resources/icon.ico"
+    },
+    "nsis": {
+      "artifactName": "Tournament Studio Setup ${version}.${ext}",
+      "oneClick": false,
+      "perMachine": false,
+      "deleteAppDataOnUninstall": false,
+      "installerIcon": "resources/icon.ico",
+      "uninstallerIcon": "resources/icon.ico"
+    },
+    "portable": {
+      "artifactName": "Tournament Studio ${version}.${ext}"
+    }
+  },
+  "devDependencies": {
+    "electron": "45.6.0",
+    "electron-builder": "26.18.0"
+  }
+}

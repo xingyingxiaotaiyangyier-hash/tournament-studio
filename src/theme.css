@@ -1,0 +1,75 @@
+/* Additive theme: existing light selectors and layout remain untouched. */
+.topbar-actions { display: flex; align-items: center; gap: 12px; }
+@media (max-width: 480px) { .topbar-actions { gap: 6px; } .topbar-actions .status-pill { display: none; } }
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --theme-bg: #0c1420;
+  --theme-panel: #152131;
+  --theme-raised: #1d2d41;
+  --theme-border: #35485d;
+  --theme-text: #e2eaf3;
+  --theme-muted: #aabbd0;
+  --theme-accent: #7db4ff;
+  --theme-selected: #16304f;
+  --theme-win: #6ee7a0;
+  --theme-win-bg: #123326;
+  --theme-gold: #edcd7e;
+  background: var(--theme-bg); color: var(--theme-text);
+}
+html[data-theme="dark"] :is(.sidebar, .topbar, .event-card, .console-layout, .match-choice, .confirmation, .stat-card, .empty-events, .template-card, .info-panel, .bracket-panel, .match-card, .upcoming-panel, .bracket-legend, .cross-group-toggle, .diagram-card, .swiss-match-card, .skip-link) {
+  background: var(--theme-panel); color: var(--theme-text); border-color: var(--theme-border);
+}
+html[data-theme="dark"] :is(.participant-row, .history-list p, .sidebar-bottom, .status-pill, .version-label, .milestone, footer, .template-tags span, .bracket-toolbar, .bracket-footer, .diagram-player, .bracket-zoom-toolbar, .swiss-pair-grid fieldset, td, th, .swiss-table td, .swiss-table th, .match-player + .match-player) { border-color: var(--theme-border); }
+html[data-theme="dark"] :is(.field, .event-switcher > span, .event-card p, .match-choice small, .match-choice strong span, .form-help, .history-list small, .brand > div > span, .workspace-label, .sidebar-bottom p, .sidebar-version, .topbar, .topbar strong, .breadcrumb-slash, .status-pill, .eyebrow, .page-heading > div > p:last-child, .version-label, .hero-tag, .hero-copy > p, .hero-note, .art-caption, .art-final small, .stat-card p, .stat-card small, .section-title > span, .empty-events p, .milestone p, .milestone-icon, footer, .template-copy p, .info-panel p, .info-panel .muted, .template-tags span, .bracket-toolbar p, .round-heading, .round-heading > span, .match-player, .champion small, .bracket-footer, .upcoming-panel > p, .upcoming-items > div, .upcoming-items span, .match-route, .bracket-legend small, .diagram-round, .diagram-seed, .diagram-team small, .workspace-backup, .cross-group-toggle span, .swiss-match-card small, .swiss-pair-grid legend) { color: var(--theme-muted); }
+html[data-theme="dark"] :is(.field input, .field select, textarea) { background: var(--theme-bg); color: var(--theme-text); border-color: var(--theme-border); }
+html[data-theme="dark"] input::placeholder, html[data-theme="dark"] textarea::placeholder { color: var(--theme-muted); opacity: 1; }
+html[data-theme="dark"] :is(input, select, textarea) { accent-color: var(--theme-accent); }
+html[data-theme="dark"] :is(button, a, input, select, textarea, [tabindex]):focus-visible { outline-color: var(--theme-accent); }
+html[data-theme="dark"] .primary-button { background: #11738e; color: #fff; }
+html[data-theme="dark"] :is(.secondary-button, .strength-settings-trigger) { background: var(--theme-raised); color: var(--theme-accent); border-color: var(--theme-border); }
+html[data-theme="dark"] .text-button { color: var(--theme-accent); }
+html[data-theme="dark"] .danger-button { background: #963e48; color: #fff; }
+html[data-theme="dark"] :is(.danger-text, .error-text, .workspace-feedback .feedback-error) { color: #ffb1ae !important; }
+html[data-theme="dark"] .nav-item { color: var(--theme-muted); }
+html[data-theme="dark"] :is(.nav-item.active, .match-choice.selected, .swiss-match-card:hover, .swiss-match-card:focus-visible) { background: var(--theme-selected); color: var(--theme-accent); border-color: var(--theme-accent); }
+html[data-theme="dark"] .nav-item i { background: var(--theme-accent); }
+html[data-theme="dark"] .brand-mark { background: #17657b; }
+html[data-theme="dark"] :is(.hero, .template-illustration) { background: #142c3b; border-color: var(--theme-border); color: var(--theme-accent); }
+html[data-theme="dark"] .hero h2 { color: var(--theme-text); }
+html[data-theme="dark"] :is(.art-card, .art-final) { background: var(--theme-raised); color: var(--theme-accent); border-color: var(--theme-border); box-shadow: none; }
+html[data-theme="dark"] :is(.orbit, .art-line) { border-color: var(--theme-border); }
+html[data-theme="dark"] .art-card i { background: #52738d; }
+html[data-theme="dark"] :is(.art-card span, .art-card b) { color: var(--theme-muted); }
+html[data-theme="dark"] :is(.stat-card > span, .section-title h2 span, .empty-symbol, .small-label, .match-heading, .seed-avatar, .diagram-card-heading, th, .swiss-table th) { background: var(--theme-raised); color: var(--theme-muted); }
+html[data-theme="dark"] .match-list { background: var(--theme-bg); border-color: var(--theme-border); }
+html[data-theme="dark"] :is(.match-open, .diagram-open) { background: var(--theme-raised); color: var(--theme-accent); border-color: var(--theme-border); }
+html[data-theme="dark"] .diagram-open:hover { background: var(--theme-selected); }
+html[data-theme="dark"] :is(.diagram-team strong, .diagram-score, .score-placeholder, .diagram-group, .bracket-stage-title) { color: var(--theme-text); }
+html[data-theme="dark"] .diagram-group { border-color: var(--theme-accent); }
+html[data-theme="dark"] :is(.notice, .save-message, .workspace-feedback) { background: #183541; color: #b5e8f2; border-color: #396778; }
+html[data-theme="dark"] :is(.warning-notice, .theme-error) { background: #3c321e !important; color: #f3d593 !important; border-color: #8a703e !important; }
+html[data-theme="dark"] .error-notice { background: #40242c !important; color: #ffb1ae !important; border-color: #965462 !important; }
+html[data-theme="dark"] .confirmation::backdrop { background: #020811b8; }
+html[data-theme="dark"] :is(.player-won, .match-winner, .seed-known, .status-completed .diagram-card-heading) { background: var(--theme-win-bg); color: var(--theme-win) !important; }
+html[data-theme="dark"] :is(.player-won .diagram-team strong, .player-won .diagram-score, .match-winner .score-placeholder, .swiss-match-card .swiss-winner, .swiss-status-qualified, .champion strong) { color: var(--theme-win); }
+html[data-theme="dark"] :is(.player-lost, .player-lost .diagram-score, .swiss-status-eliminated) { color: #dcaeaa; }
+html[data-theme="dark"] :is(.player-unresolved .diagram-team strong, .status-blocked .diagram-card-heading) { color: var(--theme-muted); }
+html[data-theme="dark"] .status-blocked .diagram-card-heading { background: var(--theme-raised); }
+html[data-theme="dark"] .swiss-status-active { color: var(--theme-accent); }
+html[data-theme="dark"] :is(.final-banner, .diagram-champion, .status-pending .diagram-card-heading) { background: #39321f; color: var(--theme-gold); }
+html[data-theme="dark"] .diagram-final { border-color: #b69a50; box-shadow: none; }
+html[data-theme="dark"] .champion > span { color: var(--theme-gold); }
+html[data-theme="dark"] .diagram-edge { stroke: #78bfaa; }
+html[data-theme="dark"] .edge-drop { stroke: #d8a56f; }
+html[data-theme="dark"] .edge-final { stroke: var(--theme-gold); }
+html[data-theme="dark"] .arrow-advance { fill: #78bfaa; }
+html[data-theme="dark"] .arrow-drop { fill: #d8a56f; }
+html[data-theme="dark"] .arrow-final { fill: var(--theme-gold); }
+html[data-theme="dark"] .bracket-legend i { border-color: #78bfaa; }
+html[data-theme="dark"] .bracket-legend .drop-key { border-color: #d8a56f; }
+html[data-theme="dark"] .bracket-legend .final-key { border-color: var(--theme-gold); }
+html[data-theme="dark"] .match-card::after { border-color: #78bfaa; }
+html[data-theme="dark"] .bracket-scroll { background-image: radial-gradient(#34465a 1px, transparent 1px); }
+/* Preserve the opaque grid tile on the unscaled viewport (prior cursor-rendering fix). */
+html[data-theme="dark"] .bracket-viewport { background-color: var(--theme-bg); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18'%3E%3Cpath fill='%230c1420' d='M0 0h18v18H0z'/%3E%3Ccircle cx='9' cy='9' r='1' fill='%2334465a'/%3E%3C/svg%3E"); }

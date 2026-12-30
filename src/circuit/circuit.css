@@ -1,0 +1,44 @@
+.cs-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start;gap:16px}
+.cs-page,.cs-page .panel-card,.cs-grid>*{min-width:0;overflow-wrap:anywhere}
+.cs-tools,.cs-rank,.cs-event{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cs-tools{margin-block:12px}
+.cs-tools h2,.cs-tools b{margin:0 auto 0 0}
+.cs-page :is(input:not([type=checkbox]),select,button){width:auto;min-width:0;max-width:100%;min-height:38px;padding:7px 10px;border:1px solid #385273;border-radius:8px;background:#102037;color:#e3edfa;font:inherit;font-size:14px;color-scheme:dark}
+.cs-page button{cursor:pointer}
+.cs-page button:disabled{cursor:default;opacity:.48}
+.cs-page button:hover:not(:disabled),.cs-page .active{background:#203f66;border-color:#6598dd}
+.cs-page button.cs-primary{background:#2166c3;border-color:#4582d2;color:white}
+.cs-page p,.cs-page small,.cs-line small{color:#adbed4;line-height:1.7;font-size:13px;margin-block:6px;display:block}
+.cs-event,.cs-line,.cs-page details{border-top:1px solid #293b53;padding-block:12px;margin-top:8px}
+.cs-event{display:block}
+.cs-event span,.cs-rank b,.cs-page [role=status]{color:#72deca;font-size:13px}
+.cs-page summary{cursor:pointer;padding:6px 0;color:#99caff;font-size:14px}
+.cs-page button.cs-rank{width:100%;justify-content:space-between;margin-bottom:5px}
+.cs-page input[type=number]{max-width:104px}
+.cs-scroll{max-height:min(44vh,400px);overflow:auto;overscroll-behavior:contain}
+.cs-trend{background:#101d31;border-radius:10px;width:100%}
+@media(max-width:1000px){.cs-grid{grid-template-columns:minmax(0,1fr)}.cs-page :is(button,select){min-height:42px}.cs-tools{gap:6px}}
+.cs-period,.cs-block{border:1px solid #334d6b;border-radius:12px;overflow:hidden;margin:12px 0;padding:0 12px;background:#101d2d}
+.cs-period-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;padding:12px;margin:0 -12px;background:#1a3451;border-left:3px solid #63d5bd}
+.cs-period-head span{font-size:13px;color:#7ae3d2}
+.cs-period-head small{flex-basis:100%;margin:0}
+.cs-period .cs-event:first-of-type{border:0;margin-top:0}
+.cs-choice{display:flex;align-items:center;gap:10px;min-height:44px;border-top:1px solid #29415c;cursor:pointer}
+.cs-choice input{width:18px;height:18px;accent-color:#60aeff;flex-shrink:0}
+.cs-review{max-height:21vh;overflow:auto;background:#102037;padding:12px;border-radius:10px}
+.cs-editor .cs-scroll{max-height:min(38dvh,460px)}
+.cs-editor .cs-tools{margin-block:8px}
+.cs-editor .cs-block:first-child{margin-top:0}
+.cs-editor .cs-block input:not([type=checkbox]){flex:1 1 140px}
+.cs-editor .cs-tools>select{flex:1 1 130px}
+.cs-editor .cs-tools:last-child{justify-content:flex-end}
+@media (min-width:901px){
+ .cs-event,.cs-block{content-visibility:auto;contain-intrinsic-size:auto 208px}
+ .cs-line{content-visibility:auto;contain-intrinsic-size:auto 74px}
+}
+.cs-page .cs-pager{gap:5px}
+.cs-page .cs-pager :is(button,select){font-size:13px;padding:4px 8px;min-height:32px}
+.cs-page .cs-pager select{flex:0 1 auto}
+@media (min-width:901px){
+ .cs-review p,.cs-scroll .cs-choice{content-visibility:auto;contain-intrinsic-size:auto 42px}
+}

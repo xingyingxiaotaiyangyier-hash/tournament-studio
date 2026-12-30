@@ -1,0 +1,55 @@
+.flow{min-width:0;overflow-wrap:anywhere}
+.flow .fl-line,.flow .fl-slot{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.flow .fl-grow{flex:1 1 auto;min-width:0}
+.flow .fl-line h3,.flow .fl-round h4{margin:0}
+.flow .fl-chips{margin:10px 0}
+.flow .fl-chips button{white-space:normal;text-align:left}
+.flow .fl-chips button[aria-pressed=true]{background:var(--wb-blue-soft);border-color:var(--wb-blue);color:var(--wb-blue)}
+.flow nav.fl-chips small{display:block;margin-top:4px;font-weight:400}
+.flow .fl-path{display:grid;gap:18px;scroll-margin-top:80px}
+.flow .fl-path .fl-line>button,.flow .fl-chips button,.flow .fl-line>button:not(.primary-button){border:1px solid var(--wb-border);border-radius:7px;padding:7px 11px;background:var(--wb-raised)}
+.flow .fl-line>button:enabled:hover{border-color:var(--wb-blue);color:var(--wb-blue)}
+.flow .fl-path .fl-line>button:disabled{opacity:.4}
+.flow .fl-line>select,.flow .fl-match{border:1px solid var(--wb-border);background:var(--wb-raised);border-radius:7px;padding:7px 10px}
+.flow .fl-match:not(:disabled):hover{border-color:var(--wb-blue);background:var(--wb-blue-soft)}
+.flow .fl-step,.flow .fl-pool,.flow>details{border-radius:var(--wb-radius);border:1px solid var(--wb-border);padding:15px;background:var(--wb-panel);min-width:0}
+.flow .fl-path .fl-step{position:relative}
+.flow .fl-path .fl-step+.fl-step:before{content:"";position:absolute;bottom:100%;height:20px;left:30px;border-left:2px solid var(--wb-blue)}
+.flow .fl-num{display:grid;place-items:center;width:30px;height:30px;color:var(--wb-blue);background:var(--wb-blue-soft);border:1px solid var(--wb-blue);border-radius:50%}
+.flow .fl-params{margin:12px 0;gap:16px}
+.flow .fl-line .field{margin:0;min-width:0}
+.flow .fl-line .field:has(input[type=number]){width:102px}
+.flow .fl-line select,.flow .fl-line input{width:auto;min-width:0;max-width:100%}
+.flow .fl-line .field input{width:100%}
+.flow :where(.fl-line,.fl-grid,.fl-step) small{color:var(--wb-muted);font-size:13px}
+.flow .fl-summary{padding:13px 16px;border-radius:8px;background:var(--wb-green-soft);color:var(--wb-green);line-height:1.6}
+.flow .fl-summary span{background:var(--wb-panel);padding:2px 9px;border-radius:5px;color:var(--wb-text)}
+.flow>details>summary{cursor:pointer;font-weight:600}
+.flow>details[open]>summary{margin-bottom:12px}
+.flow .fl-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));align-items:start;margin:8px 0}
+.flow .fl-slot{padding:7px 0;border-bottom:1px solid var(--wb-border-soft);flex-wrap:nowrap}
+.flow .fl-slot select{min-width:0;max-width:90%}
+.flow .fl-slot small,.flow .fl-slot b{flex-shrink:0}
+.flow .fl-slot b,.flow .fl-won{color:var(--wb-green)}
+.flow .fl-round{display:grid;gap:8px;min-width:0}
+.flow button.fl-match{display:grid;gap:5px;text-align:left;padding:10px 13px;white-space:normal;min-width:0;width:100%;height:auto}
+.flow .fl-match:disabled{opacity:1;background:var(--wb-panel);color:var(--wb-muted);cursor:default}
+.flow .fl-match:not(:disabled) small{color:var(--wb-blue)}
+.flow .fl-match>span{display:flex;justify-content:space-between;align-items:center;gap:12px;overflow-wrap:anywhere}
+.flow .fl-match>span b{font-variant-numeric:tabular-nums}
+.flow details+.fl-line{margin-top:12px}
+.flow .fl-step details,.flow .fl-step .fl-summary{margin-top:10px}
+.flow .fl-arrival{margin:12px 0;background:var(--wb-blue-soft);padding:9px 12px;border-radius:8px}
+.flow .fl-arrival input[type=number]{width:76px;padding:6px 8px;border:1px solid var(--wb-blue);border-radius:6px;background:var(--wb-bg);color:var(--wb-text)}
+.flow .fl-arrival b{color:var(--wb-blue)}
+.flow .fl-arrival label{display:inline-flex;align-items:center;gap:6px}
+.flow .fl-line .field:has(input[aria-label="首阶段参赛队数"]){width:128px}
+.flow .fl-chips button[aria-pressed=true]:not(.primary-button){background:var(--wb-blue-soft);border-color:var(--wb-blue);color:var(--wb-blue)}
+.flow .combo-detail>small{display:block;margin-top:6px}
+.flow .combo-detail .dialog-actions{justify-content:flex-start}
+.flow .combo-workspace .dialog-actions>button{border:1px solid var(--wb-border);padding:7px 12px;background:var(--wb-raised);border-radius:7px}
+.flow .combo-workspace .dialog-actions>button:hover{border-color:var(--wb-blue)}
+.flow .fl-line>.primary-button{margin:0}
+.flow.page-stack{gap:14px}
+.flow.page-stack nav.fl-chips{margin:0}
+.flow .fl-arrival{margin:0}
